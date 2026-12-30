@@ -1,0 +1,14 @@
+# Secrets & local config
+config.yaml
+alerts_config.json
+
+# Runtime logs, state & dumps
+zepto_monitor.log
+zepto_state.json
+dumps/
+
+# Python / macOS
+venv/
+__pycache__/
+*.pyc
+.DS_Store
